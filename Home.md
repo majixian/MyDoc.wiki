@@ -15,10 +15,15 @@ pem格式，如下为命令
 二、发送HTTPS请求的时候证书和key需要成对出现，如下为HTTPS请求时必要的参数设置：
 
 curl_setopt($ci, CURLOPT_SSL_VERIFYPEER, false);
+
 curl_setopt($ci, CURLOPT_SSLVERSION, 3);
+
 curl_setopt($ci,CURLOPT_SSLCERTTYPE,'PEM');
+
 curl_setopt($ci,CURLOPT_SSLCERT, '证书存放地址');
+
 curl_setopt($ci,CURLOPT_SSLKEYTYPE,'PEM');
+
 curl_setopt($ci,CURLOPT_SSLKEY, '密钥存放地址');
 
 
